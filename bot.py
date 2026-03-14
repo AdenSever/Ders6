@@ -35,4 +35,4 @@ async def disintegrate(ctx):
     await ctx.send(liste)
 
 
-bot.run('MTQ3NDExMTg3MjI5MzY2NjkxOQ.GW9nO8.FmnxFILvq0Iur-kFGZ7me8uRlYq57HyYTouCk8')
+bot.run('ADENIN_TOKENI')
